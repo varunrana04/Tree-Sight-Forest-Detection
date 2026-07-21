@@ -1,3 +1,16 @@
+<div align="center">
+  <h1><code>Tree-Sight-Forest-Detection<span class="cursor">_</span></code></h1>
+  <p><b>Monitoring deforestation from above. Saving trees one epoch at a time.</b></p>
+  <p>
+    <a href="https://varun-portfolio-eta.vercel.app/" target="_blank">
+      <img src="https://img.shields.io/badge/Varun_Rana-Portfolio-10b981?style=for-the-badge&logoColor=000000" alt="Portfolio" />
+    </a>
+  </p>
+</div>
+
+<br>
+
+### `[01]` system_overview
 # 🌲 Tree-Sight Forest Detection
 
 > Satellite imagery analysis for deforestation monitoring using deep learning and remote sensing techniques.
@@ -77,3 +90,10 @@ MIT License
 ## 📫 Contact
 
 **Varun Rana** — [varunrana.business@gmail.com](mailto:varunrana.business@gmail.com)
+
+<br>
+
+---
+<div align="center">
+  <sub>Built by <a href="https://github.com/varunrana04">Varun Rana</a>. <i>(Because someone has to keep the loss curve going down).</i></sub>
+</div>
